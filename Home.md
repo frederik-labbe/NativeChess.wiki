@@ -1,1 +1,1 @@
-![http://r38i.imgup.net/12431460_12dfa.jpg]()
+![Current look](http://r38i.imgup.net/12431460_12dfa.jpg)
