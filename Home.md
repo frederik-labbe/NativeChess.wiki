@@ -1,1 +1,1 @@
-![Current look](http://s12.postimg.org/5rwdl89a5/chess.png)
+![Current look](http://s22.postimg.org/icd70f2n5/chess.png)
